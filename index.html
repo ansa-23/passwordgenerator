@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Generate a <br><span>Random password</span> </h1>
+        <div class="dispaly">
+            <input type="text" id="password"  placeholder="Generate Password">
+        </div>
+        <div id="boxes">
+            
+            <label><input  class="check" id="num" type="checkbox">Number</label>
+            <label><input  class="check" id="symbol" type="checkbox">symbols</label>
+            <label><input class="check" id="alpha"    type="checkbox">Alphabets</label>
+            
+            </div>
+        <div>
+            <button id="button" onclick="makePassword()">Generate</button>
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+     
+</body>
+</html>
